@@ -15,7 +15,7 @@ Welcome to my data portfolio! Here, I showcase my projects in Data Science, Mach
 
 | **Project Link** | **Tools** | **Project Description** |
 |---|---|---|
-| ❤️ [Student Depression Analysis & Prediction App](YOUR_STUDENT_PROJECT_LINK) | Python, Pandas, NumPy, Scikit-learn, SMOTE, Streamlit | Analysed 4,464 student records and developed a machine learning prediction application. Applied data preprocessing, handled class imbalance using SMOTE, trained a Logistic Regression model and deployed an interactive Streamlit app. |
+| ❤️ [Student Depression Analysis & Prediction App](https://github.com/janaki-tech/heart-disease-prediction-ml) | Python, Pandas, NumPy, Scikit-learn, SMOTE, Streamlit | Analysed 4,464 student records and developed a machine learning prediction application. Applied data preprocessing, handled class imbalance using SMOTE, trained a Logistic Regression model and deployed an interactive Streamlit app. |
 | 🫀 [Heart Disease Prediction Using Machine Learning](YOUR_HEART_PROJECT_LINK) | Python, Jupyter Notebook, Scikit-learn | Built and compared KNN, SVM and Random Forest classification models to predict heart disease. SVM achieved the best accuracy of 89.27%. |
 
 ---
